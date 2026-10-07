@@ -1,0 +1,20 @@
+{
+  "name": "identark-agent-security",
+  "displayName": "IdentArk Agent Security",
+  "version": "0.1.0",
+  "description": "Plan IdentArk gateway integrations and verify non-secret approval evidence offline. Skills only; no workspace connection or automatic protection.",
+  "author": {
+    "name": "IdentArk",
+    "email": "hello@identark.io",
+    "url": "https://identark.io"
+  },
+  "homepage": "https://identark.io",
+  "repository": "https://github.com/identArk/identark-agent-security",
+  "license": "MIT",
+  "keywords": ["ai-agents", "agent-security", "governance", "approval-evidence", "identark"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.identark.io",
+  "supportUrl": "https://docs.identark.io",
+  "privacyPolicyUrl": "https://identark.io/privacy",
+  "termsOfServiceUrl": "https://identark.io/terms"
+}

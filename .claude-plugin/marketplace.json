@@ -1,0 +1,13 @@
+{
+  "name": "identark-tools",
+  "description": "IdentArk developer workflows for gateway integration and offline approval evidence.",
+  "owner": {
+    "name": "IdentArk"
+  },
+  "plugins": [
+    {
+      "name": "identark-agent-security",
+      "source": "./"
+    }
+  ]
+}
