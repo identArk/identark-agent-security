@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "identark-agent-security",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Plan IdentArk gateway integrations and verify non-secret approval evidence offline. Skills only; no workspace connection or automatic protection.",
   "author": {
     "name": "IdentArk",
@@ -18,13 +18,13 @@
       "interface": {
         "displayName": "IdentArk Agent Security",
         "shortDescription": "Agent security and evidence",
-        "longDescription": "Prepare a Python or TypeScript agent for IdentArk Gateway Mode, understand where provider credentials live, and check a selected non-secret approval-evidence export offline. Includes a synthetic demonstration of the real IdentArk CLI verifier accepting intact records and rejecting altered or reordered records. This skills-only plugin does not connect to an IdentArk workspace, collect credentials, execute business tools, grant approvals, or automatically protect an agent. Offline checks require Python 3.11+ and the compatible public CLI commit documented in the skill; PyPI CLI 0.1.0 is insufficient. Without an execution environment, the plugin provides local commands and explains the result without claiming it ran verification. Hash consistency does not prove complete history or server origin.",
+        "longDescription": "Prepare a Python or TypeScript agent for IdentArk Gateway Mode, understand where provider credentials live, and check a selected non-secret approval-evidence export offline. Includes a synthetic demonstration of the real IdentArk CLI verifier accepting intact records and rejecting altered or reordered records. This skills-only plugin does not connect to an IdentArk workspace, collect credentials, execute business tools, grant approvals, or automatically protect an agent. Offline checks require Python 3.11+ and identark-cli 0.1.2 or later from PyPI. Without an execution environment, the plugin provides local commands and explains the result without claiming it ran verification. Hash consistency does not prove complete history or server origin.",
         "developerName": "IdentArk",
         "category": "Developer Tools",
         "capabilities": ["Integration guidance", "Offline evidence checks"],
         "websiteURL": "https://identark.io",
         "supportURL": "https://docs.identark.io",
-        "privacyPolicyURL": "https://identark.io/privacy",
+        "privacyPolicyURL": "https://identark.io/privacy#agent-security-plugin",
         "termsOfServiceURL": "https://identark.io/terms",
         "defaultPrompt": [
           "Show me how to move my Python agent to IdentArk Gateway Mode.",

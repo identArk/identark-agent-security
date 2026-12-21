@@ -11,8 +11,8 @@ protect an agent or connect this chat to an IdentArk account.
   follow IdentArk's own browser quickstart to validate a real inference call.
 - **Verify approval evidence:** check a selected non-secret export offline,
   or show a real verifier accepting a synthetic chain and rejecting altered
-  or reordered records. Requires Python 3.11+ and a compatible public CLI;
-  the pinned setup is in the skill reference. PyPI CLI 0.1.0 is insufficient.
+  or reordered records. Requires Python 3.11+ and `identark-cli` 0.1.2 or
+  later from PyPI; setup is in the skill reference.
 
 Starter requests:
 
