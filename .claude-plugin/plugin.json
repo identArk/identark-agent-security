@@ -1,7 +1,7 @@
 {
   "name": "identark-agent-security",
   "displayName": "IdentArk Agent Security",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Plan IdentArk gateway integrations and verify non-secret approval evidence offline. Skills only; no workspace connection or automatic protection.",
   "author": {
     "name": "IdentArk",
@@ -15,6 +15,6 @@
   "icon": "./assets/icon.png",
   "documentationUrl": "https://docs.identark.io",
   "supportUrl": "https://docs.identark.io",
-  "privacyPolicyUrl": "https://identark.io/privacy",
+  "privacyPolicyUrl": "https://identark.io/privacy#agent-security-plugin",
   "termsOfServiceUrl": "https://identark.io/terms"
 }

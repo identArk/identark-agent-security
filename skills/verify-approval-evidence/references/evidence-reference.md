@@ -3,22 +3,19 @@
 ## Dependencies and release status
 
 The helper requires Python 3.11+ and the public IdentArk CLI's
-`identark_cli.core.audit_evidence` module. The PyPI `identark-cli==0.1.0`
-distribution inspected on 7 October 2026 lacks that module. Do not claim that
-installing that release enables this workflow.
-
-For review, the compatible public CLI commit is pinned:
+`identark_cli.core.audit_evidence` module. Install `identark-cli` 0.1.2 or
+later from PyPI. Release 0.1.0 lacks that module; do not claim that
+installing it enables this workflow.
 
 ```sh
 python3 -m venv .venv-identark-evidence
-.venv-identark-evidence/bin/python -m pip install "identark-cli @ https://github.com/identArk/identark-cli/archive/10dec9b9dabd37c205f22c5acb8760bbafbe28cb.tar.gz"
+.venv-identark-evidence/bin/python -m pip install "identark-cli>=0.1.2"
 ```
 
-These setup commands download the CLI and its declared dependencies. Run them
-only in an environment where software installation is authorized. Subsequent
-verification and the synthetic demo run offline. No verifier or backend code
-is vendored into this plugin. Once a compatible CLI is published to PyPI,
-update this prerequisite and retest before releasing a new plugin version.
+These setup commands download the CLI and its declared dependencies from
+PyPI. Run them only in an environment where software installation is
+authorized. Subsequent verification and the synthetic demo run offline. No
+verifier or backend code is vendored into this plugin.
 
 From this skill's directory, using the interpreter where the CLI was installed:
 
